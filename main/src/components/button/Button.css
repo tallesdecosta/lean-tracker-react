@@ -1,0 +1,9 @@
+.button-primary {
+
+    padding: 10px 15px;
+    border-radius: 10px;
+    background-color: #ff6c33;
+    color: #ffff;
+    border: 1px solid #ff6b35;
+    cursor: pointer;
+}

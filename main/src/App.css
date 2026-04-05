@@ -1,0 +1,95 @@
+#body {
+
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+
+    height: 100%;
+    width: 35px;
+}
+
+p {
+
+    color: white;
+}
+
+nav ol {
+
+    display: flex;
+    gap: 45px;
+
+}
+
+nav ol li {
+
+    font-size: 12px;
+
+}
+
+header {
+
+    background-color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    width: 100%;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+main {
+    width: 100%;
+    background-color: #faf8f6;
+    flex: 1;
+    overflow-y: auto;
+    padding: 35px 25px
+
+}
+
+footer {
+    padding: 60px;
+    background-color: #123b3d;
+    display: grid;
+    grid-template-columns: 2.5fr  1fr 1fr;
+    gap: 20px;
+
+}
+
+footer section {
+
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+
+.footer-ol {
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#footer-description {
+
+    max-width: 50%;
+
+}
+
+.projectHeader {
+
+    display: flex;
+    justify-content: space-between;
+
+}

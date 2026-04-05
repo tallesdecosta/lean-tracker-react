@@ -1,0 +1,174 @@
+.project-filter-section {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+}
+
+
+select {
+
+    appearance: none;
+    -webkit-appearance: none; /* Fallback de segurança para Safari antigo */
+    -moz-appearance: none; /* Fallback para Firefox antigo */
+    
+    /* 2. Geometria e Tipografia */
+    font-family: 'Inter', sans-serif; /* Assumindo a tipografia que validamos antes */
+    font-size: 14px;
+    font-weight: 400;
+    color: #1a1a1a;
+    background-color: #ffffff;
+    
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center; 
+    background-size: 16px; 
+    
+    padding: 6px 36px 6px 12px; 
+    
+    border: 1px solid #e5e5e5; 
+    border-radius: 6px;
+    cursor: pointer;
+    min-width: 120px; 
+    height: 40px;
+}
+
+h2 {
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+p {
+
+    font-size: 14px;
+    color: black;
+}
+
+.search-bar {
+    padding: 10px 15px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    width: 250px;
+    height: 40px;
+    border: 1px solid rgb(235, 235, 235);
+    border-radius: 6px;
+}
+
+.project-content {
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.project-table-wrapper {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: #ffff;
+
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.col-name {
+    width: 20%; 
+}
+
+.col-status {
+    width: 5%; /* Espaço suficiente apenas para a tag/badge */
+}
+
+.col-summary {
+    width: 30%; /* A maior carga de dados textual fica com a maior fatia */
+}
+
+.col-progress {
+    width: 8%; /* Assumindo que você adicione a coluna de membros da imagem */
+}
+
+/* A coluna de ações continua blindada com tamanho mínimo */
+.col-actions {
+    width: 10%; 
+}
+
+
+.project-table-header {
+
+    background-color: #f8fafb;
+    text-align: left;
+    width: 100%;
+
+}
+
+th,td {
+
+    padding: 10px 5px;
+}
+
+.double-td-wrapper {
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+}
+
+.progress-bar-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+}
+
+.progress-bar-fill {
+    flex: 1;
+    height: 10px;
+    background-color: #2ccf2a;
+    border-radius: 5px;
+}
+
+.progress-bar-icon {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #2ccf2a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    flex-shrink: 0;
+}
+
+.project-actions-wrapper {
+
+    display: flex;
+    gap: 10px;
+    justify-content: right;
+
+}
+
+.project-filter-tab {
+
+padding: 5px;
+background-color: #eeecec;
+
+}
+
+.project-filter-tab {
+
+padding: 5px;
+background-color: #eeecec;
+
+}
